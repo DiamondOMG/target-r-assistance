@@ -43,7 +43,7 @@ related:
        ▼                  ▼                ▼                  ▼
  [ ชั้นที่ 2: ดัชนีย่อยและคู่มือเฉพาะทาง ]
  SKILLS/*.md        MCP_SERVER/      00_TARGET_R_     Jarvis_TargetR_Master
- (8 Skills)         TOOLS/*.md       INDEX.md         Tops Monitor
+ (9 Skills)         TOOLS/*.md       INDEX.md         Tops Monitor
                     (11 Tool Docs)   00_ANDROID_BOX_  (Schema & Keys)
                                      INDEX.md
                                      00_HIKVISION_
@@ -76,6 +76,8 @@ related:
 | 12 | สั่ง **ส่งอีเมลรายงานหรือ Alerts** | [`MCP_SERVER/index.md`](MCP_SERVER/index.md) | [`MCP_SERVER/TOOLS/send_email.md`](MCP_SERVER/TOOLS/send_email.md) | `send_email` (Gmail SMTP) |
 | 13 | สั่ง **ADB เข้ากล่อง Playbox / Android Box** ในวงแลนเพื่อเช็คค่า เปลี่ยนค่า ดำเนินการ หรือถาม **วิธีเปิด Debug Mode** | [`SKILLS/index.md`](SKILLS/index.md)<br/>[`KNOWLEDGE/index.md`](KNOWLEDGE/index.md) | [`SKILLS/playbox_adb.md`](SKILLS/playbox_adb.md) + [`MCP_SERVER/TOOLS/playbox_adb.md`](MCP_SERVER/TOOLS/playbox_adb.md) + [`KNOWLEDGE/android-box/Playbox_ADB_Debug_Setup_Guide.md`](KNOWLEDGE/android-box/Playbox_ADB_Debug_Setup_Guide.md) | `playbox_adb` (ADB over LAN/Wi-Fi TCP/IP) |
 | 14 | ถามหรือสั่ง **สแกนอุปกรณ์ในวงแลน, ดึงรายชื่ออุปกรณ์ที่ต่อเราเตอร์ (LAN/Wi-Fi), หรือตรวจเช็คสถานะเราเตอร์ 4G LTE (ชิป, ซิม, สัญญาณ, CGNAT)** | [`SKILLS/index.md`](SKILLS/index.md) | [`SKILLS/router_control.md`](SKILLS/router_control.md) + [`MCP_SERVER/TOOLS/router_control.md`](MCP_SERVER/TOOLS/router_control.md) | `router_control` (LAN Sweep / D-Link Web API) |
+| 15 | ถามหรือใช้งาน **API Hivestack (Perion DOOH)** ของ ActMedia TH (ดึงจอ `POST postgetlist`, เพิ่มจอ `POST /api/v2/units`, Postman cURL, จัดการ Session Cookie / API Key) | [`SKILLS/index.md`](SKILLS/index.md) | [`SKILLS/hivestack_api.md`](SKILLS/hivestack_api.md) | Hivestack Public API (`api/v2`) / Web UI API (`api/ui/org`) |
+| 16 | ตรวจสอบ, แก้ไข หรือ push โค้ด **Google Apps Script ของชีต Tops Monitor** (Web App API `doGet`, สรุปผังจอ `GoogleSheet-TopsDigital-Summary`, สรุปสาขา `Store-Summary`, และสารบัญ `INDEX`) | [`SKILLS/index.md`](SKILLS/index.md)<br/>[`SHEETS_INDEX.md`](SHEETS_INDEX.md) | [`SKILLS/tops_monitor_script.md`](SKILLS/tops_monitor_script.md) | Google Clasp CLI (`@google/clasp` ใน `SANDBOX/apps-script/`) |
 
 ---
 

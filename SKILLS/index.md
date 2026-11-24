@@ -13,6 +13,8 @@ related:
   - "[[tv_control]]"
   - "[[playbox_adb]]"
   - "[[router_control]]"
+  - "[[hivestack_api]]"
+  - "[[tops_monitor_script]]"
 ---
 
 # Skills Index (เสาหลักชั้นที่ 1 — ขั้นตอนการทำงาน)
@@ -33,6 +35,8 @@ Skill คือคำแนะนำเฉพาะงานที่ช่ว�
 | ควบคุมจอ Sharp TV ในห้องทำงาน | สั่งเปิดเว็บแดชบอร์ด, เปิด/รีสตาร์ท DS Loader, สลับ HDMI บนจอ Sharp ผ่าน Tailscale + ADB | [`tv_control.md`](tv_control.md) |
 | เชื่อมต่อและจัดการกล่อง Playbox ผ่าน ADB | สั่ง ADB เข้ากล่อง Playbox ในวงแลนด้วย IP เพื่อเช็คค่า เปลี่ยนค่า ดำเนินการ หรือดูคู่มือเปิด Debug Mode | [`playbox_adb.md`](playbox_adb.md) |
 | ตรวจสอบอุปกรณ์ในวงแลนและเราเตอร์ 4G LTE | สแกนอุปกรณ์ในวงแลน (ARP/Ping sweep), ดึงรายชื่อ Client จากเราเตอร์ D-Link DWR-M930 (แยก LAN/Wi-Fi) และเช็คสถานะเราเตอร์ 4G LTE (ชิป, ซิม, ความแรงสัญญาณ, CGNAT) | [`router_control.md`](router_control.md) |
+| เชื่อมต่อและจัดการ API Hivestack (Perion) | ดึงข้อมูลจอ (POST postgetlist), สร้าง/แก้ไขจอ, โครงสร้าง Postman cURL และกลไก Auth (API Key vs Session JWT) | [`hivestack_api.md`](hivestack_api.md) |
+| ตรวจสอบและแก้ไขสคริปต์ Tops Monitor | ดึงโค้ด, ตรวจสอบโครงสร้างไฟล์ (Web App API, Summary, Index), และ push อัปเดต Google Apps Script ของชีต Tops Monitor ผ่าน Clasp | [`tops_monitor_script.md`](tops_monitor_script.md) |
 
 ## แนวทางเพิ่ม Skill
 

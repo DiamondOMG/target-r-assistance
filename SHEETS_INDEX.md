@@ -42,6 +42,7 @@ related:
 * **สิทธิ์การเข้าถึง:** Read-Only (Viewer)
 * **โฟลเดอร์:** `Jarvis_Team_Workspace / Read Only`
 * **วัตถุประสงค์:** แผนผังจุดติดตั้งจอและเราเตอร์บน Floor Plan (ภาพแปลนร้าน) ของ Tops Digital ทุกสาขา
+* **Google Apps Script:** มีสคริปต์ Container-bound ควบคุมชีตนี้ (Script ID: `1OP4SHkfb9MNycyagi1zHewDr6z_YMH4AYDkFVHCvdprFJrIt88aKfk_1`, ดูคู่มือการแก้ไขโค้ดที่ [`SKILLS/tops_monitor_script.md`](SKILLS/tops_monitor_script.md) และโค้ดใน `SANDBOX/apps-script/`)
 
 ### โครงสร้างแท็บหลัก (Core Master Tabs)
 
