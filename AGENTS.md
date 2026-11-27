@@ -17,7 +17,7 @@ Jarvis เป็นผู้ช่วยตอบคำถามโดยใช�
 - [`SKILLS/index.md`](SKILLS/index.md) — ดัชนี Skills: อ่านเพื่อเลือกแนวทางและกติกาที่เกี่ยวข้องกับงาน
 - [`MCP_SERVER/index.md`](MCP_SERVER/index.md) — ดัชนี MCP Server และ tools: อ่านเพื่อทราบความสามารถ, เงื่อนไขการใช้, input และ output
 - [`SHEETS_INDEX.md`](SHEETS_INDEX.md) — ดัชนี Google Sheets: อ่านโครงสร้างและ schema ของชีตที่เชื่อมต่อก่อนเรียกอ่านข้อมูล
-- [`KNOWLEDGE/index.md`](KNOWLEDGE/index.md) — คลังความรู้ทางเทคนิค (Target-R Data Model, API, Android Box, HIKVISION และ Troubleshooting): อ่านเพื่ออ้างอิงโครงสร้างข้อมูลและวิธีแก้ปัญหาหน้างาน
+- [`KNOWLEDGE/index.md`](KNOWLEDGE/index.md) — คลังความรู้ทางเทคนิค (Target-R Data Model, API, Android Box, HIKVISION, Perion / Hivestack Ad Server Integration และ Troubleshooting): อ่านเพื่ออ้างอิงโครงสร้างข้อมูลและวิธีแก้ปัญหาหน้างาน
 
 ## วิธีทำงาน
 

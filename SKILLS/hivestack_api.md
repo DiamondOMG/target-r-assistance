@@ -163,3 +163,12 @@
 |---|---|---|---|
 | **API Key (`hs-auth`)** | ระบบจริง (Production / Automation) | ถาวร ไม่หลุด รัน 24/7 ได้ | ต้องขอ Key จาก Support / Admin |
 | **Session Cookie** | ทดสอบ / POC ชั่วคราวบน Postman | ก๊อปปี้มาเทสได้ทันที | หลุดทุก 30 นาที, Internal API อาจเปลี่ยนโครงสร้าง, เสี่ยงติด CAPTCHA |
+
+---
+
+## 5. เอกสารเชื่อมต่อ Ad Server และการทดสอบ (Perion Knowledge Base)
+
+หากต้องการรายละเอียดฝั่ง **Screen Player / Ad Serving Integration** และขั้นตอนการทดสอบก่อนเปิดใช้งานจริง ให้เปิดอ่านเอกสารเพิ่มเติมในคลังความรู้:
+- ดัชนีหมวด Perion: [`KNOWLEDGE/perion/00_PERION_INDEX.md`](../KNOWLEDGE/perion/00_PERION_INDEX.md)
+- คู่มือ Perion Ad Server Integration API (VAST 2.0, Creatives, Play Confirmation, `hs-auth`, Error Codes, Domain Whitelisting): [`KNOWLEDGE/perion/Perion_Ad_Server_Integration_API.md`](../KNOWLEDGE/perion/Perion_Ad_Server_Integration_API.md)
+- ขั้นตอนทดสอบ UAT Sandbox และ Production Test (3 วัน, Proof-of-Play ≤ 1%): [`KNOWLEDGE/perion/Perion_Integration_Testing_Protocol.md`](../KNOWLEDGE/perion/Perion_Integration_Testing_Protocol.md)

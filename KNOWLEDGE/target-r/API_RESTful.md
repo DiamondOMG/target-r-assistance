@@ -2,6 +2,7 @@
 status: active
 type: reference
 created: 2026-07-10
+updated: 2026-11-27
 platform: target-r
 tags:
   - target-r
@@ -9,6 +10,8 @@ tags:
   - rest-api
 related:
   - "[[TARGET_R/00_TARGET_R_INDEX]]"
+  - "[[TARGET_R/API_Group_AccessControl]]"
+  - "[[TARGET_R/TargetR_Group_AccessControl_Model]]"
 ---
 
 # TargetR RESTful API
@@ -210,5 +213,18 @@ export async function uploadFile(fileBuffer, itemId, pendingId, fileName) {
   return response;
 }
 ```
+
+---
+
+### 5. หมวดหมู่ Group และ Access Control
+
+ความสัมพันธ์ระหว่าง **Group** กับ **Screen** เก็บอยู่ที่เอนทิตีกลาง `/rest-api/v1/accesscontrol` (`actorType: "group"` $\rightarrow$ `objectType: "screen"`):
+
+* **ดึงรายชื่อ Group ทั้งหมด:** `GET /rest-api/v1/group`
+* **ดึงความสัมพันธ์ Access Control:** `GET /rest-api/v1/accesscontrol`
+* **ดึงรายการจอใน Group:** `GET /rest-api/v1/screen?groupId=<GROUP_ID>`
+* **เพิ่ม / ลบจอออกจาก Group:** `POST /rest-api/v1/accesscontrol` และ `DELETE /rest-api/v1/accesscontrol/<GROUP_ID>/screen/<MAC_ADDRESS>`
+
+> ดูรายละเอียด Payload, ข้อควรระวัง, และขั้นตอน Swap Group ได้ที่ [`API_Group_AccessControl.md`](API_Group_AccessControl.md) และ [`TargetR_Group_AccessControl_Model.md`](TargetR_Group_AccessControl_Model.md)
 
 

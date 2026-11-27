@@ -70,6 +70,14 @@
   - ให้แสดงผลใน **code block** ที่มี **เฉพาะเลข MAC Address / Screen ID ล้วน ๆ บรรทัดละ 1 ตัว** เท่านั้น
   - **ห้าม** ใส่ตาราง, **ห้าม** ใส่เลขลำดับ (`1.`, `2.`), **ห้าม** ใส่ขีด `-` หรือชื่อสาขาปนใน code block เพื่อให้ผู้ใช้กด Copy ครั้งเดียวไปวางใช้งานได้ทันที
 
+## กฎการจัดการ Group ของหน้าจอ (Protected Base Groups)
+
+- ทุกหน้าจอ (Screen) ในระบบ Target-R **ต้องคง 2 กรุ๊ปหลักนี้ไว้เสมอ ห้ามลบออกเด็ดขาด**:
+  1. `OMG Digital`
+  2. `OMG Digital - Init`
+- เมื่อต้องล้างกรุ๊ปหรือย้ายกรุ๊ปตอนเปลี่ยนเครื่อง (Swap / Decommission) ให้ลบหรือย้ายเฉพาะกรุ๊ปงานอื่นๆ (เช่น `Production` หรือ `Monitor`) และต้องคง 2 กรุ๊ปหลักนี้ไว้ครบทุกครั้ง
+- ดูรายละเอียด Endpoint และ SOP การย้ายกรุ๊ปได้ที่ [`KNOWLEDGE/target-r/API_Group_AccessControl.md`](../KNOWLEDGE/target-r/API_Group_AccessControl.md)
+
 ## ข้อห้าม
 
 - ห้ามเรียก API โดยตรงจาก Model/Agent และห้ามสร้าง URL หรือ method เอง

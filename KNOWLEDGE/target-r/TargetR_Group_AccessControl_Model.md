@@ -3,7 +3,7 @@ type: reference
 status: active
 platform: target-r
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-11-27
 verified: 2026-09-28
 source: official-docs-and-read-only-api-observation
 tags:
@@ -14,6 +14,7 @@ tags:
 related:
   - "[[TARGET_R/00_TARGET_R_INDEX]]"
   - "[[TARGET_R/API_RESTful]]"
+  - "[[TARGET_R/API_Group_AccessControl]]"
 ---
 
 # TargetR Group และ Access Control: ความสัมพันธ์ไม่ใช่ปิรามิด

@@ -1,13 +1,14 @@
 ---
 type: index
 status: active
-updated: 2026-11-19
+updated: 2026-11-27
 parent: "[[00_INDEX]]"
 related:
   - "[[00_INDEX]]"
   - "[[target-r/00_TARGET_R_INDEX]]"
   - "[[android-box/00_ANDROID_BOX_INDEX]]"
   - "[[hikvision/00_HIKVISION_INDEX]]"
+  - "[[perion/00_PERION_INDEX]]"
 ---
 
 # Knowledge Index (เสาหลักชั้นที่ 1 — คลังความรู้ทางเทคนิค)
@@ -23,6 +24,7 @@ related:
 | **Target-R & API** | Data Model ของ Screen/Sequence, Neon Sync APIs, Target-R APIs, อาการจอติดใบ้ (`Player comms problem`), ESC/POS Printer | [`target-r/00_TARGET_R_INDEX.md`](target-r/00_TARGET_R_INDEX.md) |
 | **Android Box & Sharp TV** | สเปกกล่อง HK1 RBOX K8, Playbox กลม, RK3328, ปัญหาพิกัด Wi-Fi / GPS, คู่มือเปิด Debug Mode & เชื่อมต่อ ADB กล่อง Playbox และคู่มือ Sharp Smart TV (Tailscale + ADB) | [`android-box/00_ANDROID_BOX_INDEX.md`](android-box/00_ANDROID_BOX_INDEX.md) |
 | **HIKVISION** | สเปกจอ HIKVISION, การเปิดสิทธิ์ AnyDesk/ADB, ติดตั้ง MPV และตั้งค่า USB Camera UVC | [`hikvision/00_HIKVISION_INDEX.md`](hikvision/00_HIKVISION_INDEX.md) |
+| **Perion / Hivestack** | คู่มือเชื่อมต่อ Perion Ad Server API (VAST 2.0, Creatives, Play Confirmation, Header Auth, Error Codes, Domain Whitelisting) และแนวทางทดสอบ UAT Sandbox / Production Test (Proof-of-Play ≤ 1%) | [`perion/00_PERION_INDEX.md`](perion/00_PERION_INDEX.md) |
 
 ## กฎสำคัญ
 

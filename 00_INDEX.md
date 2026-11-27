@@ -1,7 +1,7 @@
 ---
 type: index
 status: active
-updated: 2026-11-19
+updated: 2026-11-27
 related:
   - "[[AGENTS]]"
   - "[[SKILLS/index]]"
@@ -11,6 +11,7 @@ related:
   - "[[KNOWLEDGE/target-r/00_TARGET_R_INDEX]]"
   - "[[KNOWLEDGE/android-box/00_ANDROID_BOX_INDEX]]"
   - "[[KNOWLEDGE/hikvision/00_HIKVISION_INDEX]]"
+  - "[[KNOWLEDGE/perion/00_PERION_INDEX]]"
 ---
 
 # 00_INDEX — สารบัญหลักระบบ Jarvis (Pyramid Root)
@@ -48,6 +49,8 @@ related:
                                      INDEX.md
                                      00_HIKVISION_
                                      INDEX.md
+                                     00_PERION_
+                                     INDEX.md
                                            │
                                            ▼
  [ ชั้นที่ 3: เอกสารรายละเอียดและพื้นที่ทำงาน ]
@@ -69,7 +72,7 @@ related:
 | 5 | ถามวิธีใช้งานหรือเตรียมข้อมูลเข้าเว็บ **`https://tops.actx.digital`** (Act-X Programmatic CMS ทั้ง 15 เครื่องมือ) | [`SKILLS/index.md`](SKILLS/index.md) | [`SKILLS/programmatic_cms_guide.md`](SKILLS/programmatic_cms_guide.md) | คู่มือ 15 หน้า CMS + `targetr_fuzzy_search` / `targetr_query` / `prepare_targetr_update` |
 | 6 | สั่ง **ควบคุมจอ Sharp Smart TV ในห้องทำงาน** (`จอซ้าย`/`จอ 2`, `จอขวา`/`จอ 3` เปิดเว็บ, เปิด/รีสตาร์ท `dsloader`, สลับ HDMI/OS, เช็คสถานะ) | [`SKILLS/index.md`](SKILLS/index.md)<br/>[`KNOWLEDGE/index.md`](KNOWLEDGE/index.md) | [`SKILLS/tv_control.md`](SKILLS/tv_control.md) + [`MCP_SERVER/TOOLS/tv_control.md`](MCP_SERVER/TOOLS/tv_control.md) + [`KNOWLEDGE/android-box/Sharp_TV_Tailscale_ADB_Runbook.md`](KNOWLEDGE/android-box/Sharp_TV_Tailscale_ADB_Runbook.md) | `tv_control` (ADB over Tailscale) |
 | 7 | สั่ง **จดบันทึกความรู้หน้างาน/SOP ใหม่** หรือ **ค้นหาวิธีแก้ปัญหาที่ทีมบันทึกไว้แบบ Real-time** | [`SKILLS/index.md`](SKILLS/index.md)<br/>[`SHEETS_INDEX.md`](SHEETS_INDEX.md) | [`SKILLS/team_knowledge.md`](SKILLS/team_knowledge.md) + [`MCP_SERVER/TOOLS/team_knowledge.md`](MCP_SERVER/TOOLS/team_knowledge.md) | `team_knowledge_search`, `team_knowledge_save` (แท็บ `Team_Knowledge` & Google Drive) |
-| 8 | ถาม **Data Model, โครงสร้าง JSON, หรือ API เชิงเทคนิคของ Target-R / Neon Sync** | [`KNOWLEDGE/index.md`](KNOWLEDGE/index.md) | [`KNOWLEDGE/target-r/00_TARGET_R_INDEX.md`](KNOWLEDGE/target-r/00_TARGET_R_INDEX.md) | เอกสาร 14 ไฟล์ใน `KNOWLEDGE/target-r/` |
+| 8 | ถาม **Data Model, โครงสร้าง JSON, หรือ API เชิงเทคนิคของ Target-R / Neon Sync (รวมถึง Group / Access Control API)** | [`KNOWLEDGE/index.md`](KNOWLEDGE/index.md) | [`KNOWLEDGE/target-r/00_TARGET_R_INDEX.md`](KNOWLEDGE/target-r/00_TARGET_R_INDEX.md) | เอกสาร 15 ไฟล์ใน `KNOWLEDGE/target-r/` |
 | 9 | ถาม **สเปกกล่อง Android Box (`HK1 RBOX K8`, `AIS Playbox กลม`, `ACTMEDIA RK3328`) หรือปัญหาพิกัด Wi-Fi / GPS เพี้ยน** | [`KNOWLEDGE/index.md`](KNOWLEDGE/index.md) | [`KNOWLEDGE/android-box/00_ANDROID_BOX_INDEX.md`](KNOWLEDGE/android-box/00_ANDROID_BOX_INDEX.md) | เอกสาร 7 ไฟล์ใน `KNOWLEDGE/android-box/` |
 | 10 | ถาม **สเปกจอ HIKVISION, การตั้งค่า AnyDesk/ADB, MPV Player, หรือกล้อง USB UVC** | [`KNOWLEDGE/index.md`](KNOWLEDGE/index.md) | [`KNOWLEDGE/hikvision/00_HIKVISION_INDEX.md`](KNOWLEDGE/hikvision/00_HIKVISION_INDEX.md) | เอกสาร 4 ไฟล์ใน `KNOWLEDGE/hikvision/` |
 | 11 | ถาม **ชื่อสาขาภาษาไทย/คำย่อ หรือตำแหน่งจุดติดตั้งจอและเราเตอร์บนผังร้าน (Floor Plan)** | [`SHEETS_INDEX.md`](SHEETS_INDEX.md) | [`SHEETS_INDEX.md`](SHEETS_INDEX.md) | Google Sheets `Jarvis_TargetR_Master` (`Location`, `Projects`, `Labels`) และ `Tops Monitor` |
@@ -78,6 +81,7 @@ related:
 | 14 | ถามหรือสั่ง **สแกนอุปกรณ์ในวงแลน, ดึงรายชื่ออุปกรณ์ที่ต่อเราเตอร์ (LAN/Wi-Fi), หรือตรวจเช็คสถานะเราเตอร์ 4G LTE (ชิป, ซิม, สัญญาณ, CGNAT)** | [`SKILLS/index.md`](SKILLS/index.md) | [`SKILLS/router_control.md`](SKILLS/router_control.md) + [`MCP_SERVER/TOOLS/router_control.md`](MCP_SERVER/TOOLS/router_control.md) | `router_control` (LAN Sweep / D-Link Web API) |
 | 15 | ถามหรือใช้งาน **API Hivestack (Perion DOOH)** ของ ActMedia TH (ดึงจอ `POST postgetlist`, เพิ่มจอ `POST /api/v2/units`, Postman cURL, จัดการ Session Cookie / API Key) | [`SKILLS/index.md`](SKILLS/index.md) | [`SKILLS/hivestack_api.md`](SKILLS/hivestack_api.md) | Hivestack Public API (`api/v2`) / Web UI API (`api/ui/org`) |
 | 16 | ตรวจสอบ, แก้ไข หรือ push โค้ด **Google Apps Script ของชีต Tops Monitor** (Web App API `doGet`, สรุปผังจอ `GoogleSheet-TopsDigital-Summary`, สรุปสาขา `Store-Summary`, และสารบัญ `INDEX`) | [`SKILLS/index.md`](SKILLS/index.md)<br/>[`SHEETS_INDEX.md`](SHEETS_INDEX.md) | [`SKILLS/tops_monitor_script.md`](SKILLS/tops_monitor_script.md) | Google Clasp CLI (`@google/clasp` ใน `SANDBOX/apps-script/`) |
+| 17 | ถามเรื่อง **Perion Ad Server Integration API (VAST 2.0, Creatives pre-cache, Play Confirmation 30 นาที, `hs-auth`, Error Codes, Domain Whitelisting) และขั้นตอนทดสอบ UAT Sandbox / Production Test (Proof-of-Play ≤ 1%)** | [`KNOWLEDGE/index.md`](KNOWLEDGE/index.md) | [`KNOWLEDGE/perion/00_PERION_INDEX.md`](KNOWLEDGE/perion/00_PERION_INDEX.md) | เอกสาร 2 ไฟล์ใน `KNOWLEDGE/perion/` + PDF ต้นฉบับ |
 
 ---
 
@@ -87,7 +91,7 @@ related:
 - [`AGENTS.md`](AGENTS.md) = กฎระบบหลัก ขั้นตอนการทำงานของ Agent และสิทธิ์ `PERMISSION` (`staff` / `admin`)
 - `SKILLS/` = กฎการตัดสินใจ ลำดับขั้นการทำงาน และคู่มือเฉพาะงาน (Workflows)
 - `MCP_SERVER/` = Python FastMCP Server (`jarvis_mcp/`), เอกสาร Contract (`TOOLS/*.md`) และ Unit Tests (`tests/`)
-- `KNOWLEDGE/` = คลังความรู้ทางเทคนิคที่คัดกรองและตัดค่าลับออกแล้ว แบ่งเป็น `target-r/`, `android-box/`, `hikvision/`
+- `KNOWLEDGE/` = คลังความรู้ทางเทคนิคที่คัดกรองและตัดค่าลับออกแล้ว แบ่งเป็น `target-r/`, `android-box/`, `hikvision/`, `perion/`
 - [`SHEETS_INDEX.md`](SHEETS_INDEX.md) = Data Dictionary ของ Google Sheets (`Jarvis_TargetR_Master`, `Tops Monitor`)
 - `SANDBOX/` = พื้นที่ทำงานและเก็บไฟล์ผลลัพธ์ชั่วคราว (`.csv`, `.tsv`, `.json`, สคริปต์ทดสอบ) — ดู [`SANDBOX/README.md`](SANDBOX/README.md)
 - [`setup_team.bat`](setup_team.bat) & [`README.md`](README.md) = คู่มือและสคริปต์ติดตั้งระบบสำหรับทีม Operation
@@ -106,6 +110,7 @@ related:
 - [`KNOWLEDGE/target-r/00_TARGET_R_INDEX.md`](KNOWLEDGE/target-r/00_TARGET_R_INDEX.md) = ดัชนีหมวด Target-R Data Model, Neon Sync, Troubleshooting และ API
 - [`KNOWLEDGE/android-box/00_ANDROID_BOX_INDEX.md`](KNOWLEDGE/android-box/00_ANDROID_BOX_INDEX.md) = ดัชนีหมวด Android TV Box และคู่มือ Sharp Smart TV (7 ไฟล์)
 - [`KNOWLEDGE/hikvision/00_HIKVISION_INDEX.md`](KNOWLEDGE/hikvision/00_HIKVISION_INDEX.md) = ดัชนีหมวดจอ HIKVISION, AnyDesk/ADB, MPV และ USB Camera
+- [`KNOWLEDGE/perion/00_PERION_INDEX.md`](KNOWLEDGE/perion/00_PERION_INDEX.md) = ดัชนีหมวด Perion / Hivestack Ad Server Integration API และ Testing Protocol (UAT & Production)
 
 ---
 

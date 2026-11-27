@@ -1,7 +1,7 @@
 ---
 type: index
 status: active
-updated: 2026-11-18
+updated: 2026-11-27
 parent: "[[KNOWLEDGE/index]]"
 related:
   - "[[00_INDEX]]"
@@ -15,6 +15,7 @@ related:
   - "[[API_DPoP]]"
   - "[[API_RESTful]]"
   - "[[TargetR_Group_AccessControl_Model]]"
+  - "[[API_Group_AccessControl]]"
   - "[[API_Sequence_Manipulation]]"
   - "[[API_Playback_Simulation]]"
   - "[[API_Content_Building]]"
@@ -45,6 +46,7 @@ related:
 ## Group และ Access Control
 
 - [Group / Access Control Data Model](TargetR_Group_AccessControl_Model.md)
+- [TargetR Group & Access Control API](API_Group_AccessControl.md)
 
 ## API Documentation
 
@@ -53,6 +55,7 @@ related:
 - [TargetR Remote Trigger API](API_Remote_Trigger.md)
 - [TargetR Direct Proof of Play (DPoP) API](API_DPoP.md)
 - [TargetR RESTful API](API_RESTful.md)
+- [TargetR Group & Access Control API](API_Group_AccessControl.md)
 - [TargetR Sequence Manipulation API](API_Sequence_Manipulation.md)
 - [TargetR Playback Simulation API](API_Playback_Simulation.md)
 - [TargetR Content Building API](API_Content_Building.md)
