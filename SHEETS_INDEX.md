@@ -1,7 +1,7 @@
 ---
 type: index
 status: active
-updated: 2026-11-18
+updated: 2026-11-30
 parent: "[[00_INDEX]]"
 related:
   - "[[00_INDEX]]"
@@ -51,22 +51,21 @@ related:
 | **`Link2Store`** | ตารางจับคู่สาขาทางการ | `No.`, `Retail`, `Store Fomat`, `Full Code`, `Store Code`, `Store Name`, `Status` | `Full Code` = `STC`<br/>`Store Code` = `storeCode`<br/>`Store Name` = `storeLocation` |
 | **`Store-Summary`** | สรุปความคืบหน้าของแต่ละสาขา | `storeLocation`, `storeCode`, `position`, `progress`, `retailer`, `retailer_type`, `branch_thai`, `gpsLatitude` | `storeLocation`, `storeCode`, `branch_thai` (ชื่อไทยทางการ) |
 | **`GoogleSheet-TopsDigital-Summary`** | รวมรายการตำแหน่งจอทุกสาขา | `device`, `macaddress`, `number`, `position_x`, `position_y`, `image`, `formation`, `retailer_type` | รวมทุกจุดติดตั้งในชีตเดียว |
+| **`Perion-FloorCPM`** | ตารางกฎ Floor CPM กลางสำหรับ Perion | `rule_id`, `retailer`, `network`, `perion_screen_type`, `match_signage_formats`, `floor_cpm`, `currency`, `notes` | จับคู่ `retailer` + `signageFormat` (แคช KV 2 ชม.) |
+| **`Perion-ScreenSpec`** | ตารางขนาดจอกายภาพมาตรฐาน (cm) | `spec_id`, `screen_size_label`, `retailer`, `match_asset_type_ids`, `match_keywords`, `landscape_width_cm`, `landscape_height_cm`, `portrait_width_cm`, `portrait_height_cm` | จับคู่ `AssetTypeId` / Keyword + Orientation (แคช KV 2 ชม.) |
 | **`README`** | ที่เก็บ Asset แผนผัง | ลิงก์ Cloudinary โฟลเดอร์เก็บภาพ Floor Plan | - |
 
-### แท็บประจำสาขา (`TopsDigital-<StoreName>`, 130+ แท็บ)
+### แท็บประจำสาขา (`TopsDigital-<StoreName>`, 120+ แท็บ — โครงสร้าง 19 คอลัมน์ `A:S`)
 
-เช่น `TopsDigital-WanghinPlazaLagoon`, `TopsDigital-EkkamaiRamintra`
+> **หมายเหตุสถาปัตยกรรม:** ตำแหน่งและข้อมูล `screen` ถูกย้ายไปเก็บที่ **Target-R** เป็น Single Source of Truth แล้ว ในแท็บสาขาของ Google Sheet จะเก็บเฉพาะ **อุปกรณ์ Router/Infra (`A:E`)** และ **ข้อมูลระดับสาขา (`F:S` แถว 2)** ส่วนคอลัมน์ตั้งแต่ `V+` เป็นต้นไปเป็นข้อมูล Router S/N, WiFi และ Link2Store
 
-| คอลัมน์ | ความหมาย | ตัวอย่าง | การนำไปใช้ |
+| คอลัมน์ | ชื่อฟิลด์ (`A1:S1`) | ความหมาย | ตัวอย่าง / การนำไปใช้ |
 |---|---|---|---|
-| `device` | ชนิดอุปกรณ์ | `screen`, `router` | แยกจอออกจากอุปกรณ์เน็ตเวิร์ก |
-| `macaddress` | ตัวระบุอุปกรณ์ | `020071734629` (จอ)<br/>`5A93` (เราเตอร์) | **ตรงกับ `screenId` ใน Target-R (Neon)**<br/>*(ถ้าเป็น router คือ 4 ตัวท้ายของ Mac เราเตอร์)* |
-| `number` | หมายเลขจอประจำสาขา | `1`, `2`, `3` | ใช้ระบุหมายเลขตำแหน่งบนผัง |
-| `position_x` | พิกัดแนวนอนบนภาพแปลน | `67.0%` | จุดพิกัดแกน X บน Floor Plan |
-| `position_y` | พิกัดแนวตั้งบนภาพแปลน | `49.1%` | จุดพิกัดแกน Y บน Floor Plan |
-| `image` | URL ภาพแผนผังร้าน | `https://res.cloudinary.com/...` | รูป Floor Plan ประจำสาขานั้น |
-| `formation` | การจัดวางจอ | `1`, `2x1`, `3x1` | รูปแบบการติดตั้งจอเดี่ยวหรือวิดีโอวอลล์ |
-| `retailer_type` | รูปแบบสาขา | `Premium`, `Foodhall`, `Market` | รูปแบบการจัดหมวดหมู่ Tops |
+| `A–E` | `device`, `macaddress`, `number`, `position_x`, `position_y` | ข้อมูลตำแหน่ง Router/Infra บนผังร้าน | `router`, `D0FC`, `1`, `74.9%`, `52.5%` |
+| `F–H` | `image`, `formation`, `retailer_type` | ลิงก์ภาพแปลน, สัดส่วนผัง, ประเภทห้าง | `https://res.cloudinary.com/...`, `1`, `Market` |
+| `I–L` | `branch_thai`, `gpsLatitude`, `gpsLongitude`, `progress` | ชื่อไทยสาขา, พิกัดแผนที่, สถานะงาน | `เซนต์หลุยส์`, `13.70661`, `100.52697`, `success` |
+| `M–O` | `storeLocation`, `STC`, `retailer` | ชื่อสาขา, รหัส `STC` เชื่อม Target-R, แบรนด์ | `TopsDigital-SaintLouis`, `TM090`, `Tops` |
+| `P–S` | `site_name`, `zip_code`, `region`, `city` | ที่อยู่/ชื่อสาขาตามมาตรฐาน Perion | `Tops Market - Saint Louis`, `10120`, `Bangkok Metropolis`, `Sathorn` |
 
 > **หมายเหตุ:** แท็บที่ขึ้นต้นด้วยตัวเลข (เช่น `142 TM142...`) ให้มองข้าม เนื่องจากยังไม่มีข้อมูล
 

@@ -139,20 +139,23 @@
 
 ### หมวดที่ 4: แผนที่ ผังสาขา และอุปกรณ์ทีวี (Map, Floor Plan & Smart TV)
 
-#### 11. Map & Summary Toolbox (แผนที่จุดติดตั้งทั่วประเทศและกราฟสรุปข้อมูล)
-- **Production URL:** https://tops.actx.digital/map (สามารถระบุสาขาผ่าน URL ได้ เช่น `https://tops.actx.digital/map?store=<ชื่อสาขา>`)
+#### 11. Map & Summary Toolbox (แผนที่จุดติดตั้งทั่วประเทศ, ตารางจอ & Perion-Ready CSV)
+- **Production URL:** https://tops.actx.digital/map (สามารถระบุสาขาผ่าน URL ได้ เช่น `https://tops.actx.digital/map?store=<ชื่อสาขา>` และคลิกลิงก์ไปแก้ไขผังต่อได้ที่ `/custom_map?store=<ชื่อสาขา>`)
 - **ทำอะไรได้บ้าง:**
-  - แสดงแผนที่ประเทศไทยแบบ Interactive ดูจำนวนจุดติดตั้งแยกตามภูมิภาค จังหวัด และคลิกดูรายละเอียดรายสาขา
-  - มี **Summary Toolbox** สำหรับกรองและดูสถิติพร้อมกราฟแยกตาม: `Store`, `Retailer Type`, `Signage Format`, `Screen ID`, `Retailer`, `Player type`, `Player shape`, `RAM`, `Installation`, `STC`, `Asset type`, `Asset name`
+  - แสดงแผนที่ประเทศไทยแบบ Interactive สำหรับสาขาที่มีพิกัด Lat/Long (ช่องค้นหา `search only store have lat/long`) พร้อมปุ่มเปิด Modal ดูผังและ DPoP รายสาขา
+  - มี **Map Toolbox** กรองและนับจำนวนจอตาม 12 มิติ (`Store`, `Retailer Type`, `Signage Format`, `Screen ID`, `Retailer`, `Player type`, `Player shape`, `RAM`, `Installation`, `STC`, `Asset type`, `Asset name`) — อ้างอิง `STC` ตรงกับ Google Sheet
+  - **ปุ่ม `ตาราง` (Screen List Modal):** แสดงตารางรายจอแบบ Dynamic Columns พร้อมค้นหา/เรียง/แบ่งหน้า/Export CSV และสลับโหมดเป็น **`Perion-Ready (Sync / CSV)`** (โหลดแบบ Lazy พร้อมแถบ Progress Bar) เพื่อตรวจสถานะความพร้อม (`Synced` / `Needs Create` / `Incomplete`), ดูฟิลด์ที่ขาด (`Missing Fields`), และกด `Export Perion CSV`
 
-#### 12. Custom Map / Store Layout Editor (เครื่องมือปักหมุดจอและแก้ไขผังสาขา)
+#### 12. Custom Map / Store Layout Editor (เครื่องมือปักหมุดจอ, เปลี่ยนเครื่อง, สร้างแท็บ & แก้ไขผังสาขา)
 - **Production URL:** https://tops.actx.digital/custom_map
 - **ทำอะไรได้บ้าง:**
-  - เลือกสาขาจากฐานข้อมูล Google Sheets เพื่อจัดการภาพแผนผังภายในร้าน (Floor Plan)
-  - อัปโหลดรูปแผนผังหรือไฟล์ **PDF** (ระบบแปลงหน้า PDF เป็นรูปภาพให้อัตโนมัติ)
-  - ครอป (Crop) และหมุนภาพตามสัดส่วนมาตรฐาน 4 รูปแบบ (`11:9`, `16:7`, `12:9`, `16:7.5`) แล้วอัปโหลดขึ้น Cloudinary
-  - **ปักหมุดและลากวางตำแหน่งอุปกรณ์บนผังร้าน:** เลือกวางหมุด `screen` (จอโฆษณา) หรือ `router` (จุดกระจายสัญญาณอินเทอร์เน็ต) พร้อมกรอกรายละเอียดของแต่ละจุด
-  - แก้ไขข้อมูลรายละเอียดสาขา (Branch Details) แล้วกดบันทึกลง Google Sheets หรือดาวน์โหลดภาพแผนผังออกมาเป็นไฟล์ PNG
+  - ค้นหาสาขาจากชื่อ/ชื่อไทย/`STC` พร้อมแถบติดตามสาขาที่ข้อมูลยังไม่ครบ (`ทั้งหมด | ครบ | ไม่ครบ` และชิปกรอง `ขาดรูป`, `ขาดพิกัด`, `ยังไม่ปักหมุด`, `In Progress`, `ขาด STC`, `ขาดชื่อไทย`)
+  - **ปุ่ม `+ เพิ่มแท็บ`:** เปิด Modal เลือกไฟล์ Monitor (`Tops Monitor` ที่ใช้งานอยู่ หรือเตรียมรองรับ `Big C Monitor` ในอนาคต) เพื่อสร้างแท็บสาขาใหม่ 19 คอลัมน์ (`A:S`) ใน Google Sheet พร้อมตรวจชื่อซ้ำอัตโนมัติ
+  - อัปโหลดรูปแผนผังหรือไฟล์ **PDF** ครอป/หมุนตามสัดส่วน (`11:9`, `16:7`, `12:9`, `16:7.5`) ขึ้น Cloudinary
+  - **ปักหมุดและจัดการสถานะจอ (Target-R เป็น Single Source of Truth) & เราเตอร์ (Google Sheet):**
+    - แยกหมวด **`🟡 Stand By`** ออกจาก **`จอที่ยังไม่ปักหมุด`** และรายการปักหมุดแล้ว (`Markers List`)
+    - **ปุ่ม `🔄 เปลี่ยนเครื่อง` (Swap Screen Modal):** ใส่ MAC เครื่องใหม่ พร้อมเลือกปลายทางเครื่องเดิม 3 แบบ (`Standby ในห้างนี้`, `กลับออฟฟิศ OFFICE-VANITII`, `กลับคลัง OFFICE-WH`) และ **ย้าย Group ใน Target-R ให้อัตโนมัติ** (คัดลอกทุก Group จากเครื่องเดิมให้เครื่องใหม่ แล้วล้าง Group เครื่องเดิมให้เหลือเฉพาะ `OMG Digital` และ `OMG Digital - Init`)
+  - **แท็บ `Det`:** แก้ไข `STC`, `Branch Thai`, `Retailer Type`, `Latitude`/`Longitude`, `Progress`, และ **`Perion Location`** (`Site Name`, `Zip Code`, `Region`, `City`) แล้วกดบันทึกทีเดียวทั้ง Target-R และ Google Sheet (`A1:S`)
 
 #### 13. Smart TV Setup & Device Approval (เชื่อมต่อและอนุมัติทีวีดูแผนที่)
 - **URL สำหรับเปิดบนทีวี:** https://tops.actx.digital/tv-setup

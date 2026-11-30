@@ -13,7 +13,7 @@ tags:
   - integration
   - testing
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-30
 parent: "[[KNOWLEDGE/index]]"
 related:
   - "[[00_INDEX]]"
@@ -21,6 +21,7 @@ related:
   - "[[SKILLS/hivestack_api]]"
   - "[[Perion_Ad_Server_Integration_API]]"
   - "[[Perion_Integration_Testing_Protocol]]"
+  - "[[Perion_Data_Sync_Mapping]]"
 ---
 
 # 00_PERION_INDEX (ดัชนีย่อยชั้นที่ 2 — Perion / Hivestack Ad Server)
@@ -33,6 +34,7 @@ related:
 
 - [`Perion_Ad_Server_Integration_API.md`](Perion_Ad_Server_Integration_API.md) — คู่มือเชื่อมต่อ Perion Ad Server API (Ad Serving VAST 2.0, Creatives pre-cache 24 ชม., Play Confirmation ภายใน 30 นาที, Endpoint UAT/Prod, Header Auth `hs-auth`, Error Codes และ Domain Whitelisting)
 - [`Perion_Integration_Testing_Protocol.md`](Perion_Integration_Testing_Protocol.md) — ขั้นตอนและเกณฑ์ทดสอบการเชื่อมต่อ 2 ระยะ (Phase 1 UAT Sandbox 3 วัน + Phase 2 Production Test 3 วันบน 3 จอจริง, รูปแบบ Proof-of-Play Report, เกณฑ์ Discrepancy ≤ 1% และเงื่อนไขการรับสิทธิ์ Login)
+- [`Perion_Data_Sync_Mapping.md`](Perion_Data_Sync_Mapping.md) — โครงสร้างการแมปข้อมูลระหว่าง Target-R + Google Sheets (`Perion-FloorCPM`, `Perion-ScreenSpec`, ฟิลด์ `site_name/zip_code/region/city`, `perionUnitId`, `displaysConnected`) เพื่อเตรียมข้อมูลและ Export CSV พร้อมซิงก์เข้า Perion
 
 ## เอกสารอ้างอิงและ Skill ที่เกี่ยวข้อง
 
